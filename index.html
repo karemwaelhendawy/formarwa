@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#5a0f1f">
+  <meta name="robots" content="noindex,nofollow">
+  <title>For Marwa 🎁 | A New Year Gift</title>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="For Marwa">
+  <meta property="og:url" content="https://memories-christmas.surge.sh/">
+  <meta property="og:title" content="For Marwa 🎁 | A New Year Gift">
+  <meta property="og:description" content="A little New Year gift, made especially for Marwa, with love and friendship.">
+  <meta property="og:image" content="https://memories-christmas.surge.sh/assets/share-preview.jpg">
+  <meta property="og:image:secure_url" content="https://memories-christmas.surge.sh/assets/share-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A wrapped Christmas gift with a burgundy velvet bow beside a lit tree">
+  <meta name="description" content="A little New Year gift, made especially for Marwa, with love and friendship.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="For Marwa 🎁 | A New Year Gift">
+  <meta name="twitter:description" content="A little New Year gift, made especially for Marwa, with love and friendship.">
+  <meta name="twitter:image" content="https://memories-christmas.surge.sh/assets/share-preview.jpg">
+  <style>
+    body { background: #5a0f1f; }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css?v=44">
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+
+  <!-- 1. GATE -->
+  <section id="gate" class="gate">
+    <label class="gate__label" for="pw"><span class="gate__name">Marwa</span>Enter the password to open your New Year gift.</label>
+    <div class="gift" id="gift">
+      <span class="gift__glow" aria-hidden="true"></span>
+      <img class="gift__base" src="./assets/gate-base.png" alt="" aria-hidden="true">
+      <img class="gift__lid" src="./assets/gate-lid.png" alt="A cream gift box with green trees, snowflakes and a burgundy bow">
+      <form id="gateForm" class="gate__form" novalidate>
+        <div class="gate__row">
+          <input id="pw" type="text" inputmode="numeric" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="&bull;&bull;&bull;&bull;" aria-label="Password">
+          <button type="submit">Open</button>
+        </div>
+        <p id="gateErr" class="gate__err" role="status" aria-live="polite"></p>
+      </form>
+      <span class="burst" id="burst" aria-hidden="true"></span>
+    </div>
+  </section>
+
+  <!-- SITE -->
+  <main id="site" class="site" hidden>
+    <!-- 2. TREE -->
+    <section class="tree" aria-label="شجرة أمنيات مروة">
+      <div class="tree__stage" id="treeStage">
+        <img class="tree__img" src="./assets/tree.jpg" alt="Christmas tree">
+      </div>
+    </section>
+
+    <!-- 3. HAPPY NEW YEAR CARD -->
+    <section class="cardwrap">
+      <div class="card reveal">
+        <img class="card__bg" src="./assets/card.jpg" alt="">
+        <div class="card__text">
+          <h2 class="card__title">For Marwa</h2>
+          <p>Happy New Year, Marwa! I made this little page just for you because you’re such a wonderful friend. Thank you for every laugh, kind word, and lovely memory we share. May your year be full of happiness, success, exciting adventures, and all the little things that make you smile. I’m so lucky to have you in my life. Here’s to more beautiful memories and an even stronger friendship!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SONG -->
+    <section class="song reveal">
+      <h3 class="song__title">
+        <button class="song__toggle" id="songToggle" type="button" aria-pressed="false" aria-label="Play our song">Play our song</button>
+      </h3>
+      <div class="vinyl" id="vinyl" role="button" tabindex="0" aria-pressed="false" aria-label="Play our song">
+        <div class="vinyl__spin" id="vinylSpin">
+          <img class="vinyl__disc" src="./assets/disc.png" alt="A burgundy vinyl record">
+        </div>
+        <span class="vinyl__label" aria-hidden="true"><span class="vinyl__word">Christmas</span><i class="vinyl__play"></i></span>
+      </div>
+      <audio id="audio" src="./assets/song.mp3" preload="auto" playsinline loop></audio>
+    </section>
+
+    <!-- 6. CLOSING -->
+    <section class="closing reveal">
+      <div class="closing__box">
+        <span class="closing__velvet" aria-hidden="true"></span>
+        <img class="closing__bow" src="./assets/bow-real.png" alt="">
+        <p class="closing__text">Made especially for Marwa, my wonderful friend. Here’s to a year full of laughter, happy surprises, and beautiful memories.</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+    <button class="lightbox__close" id="lbClose" aria-label="إغلاق">×</button>
+    <article class="wish-card" lang="ar" dir="rtl">
+      <span class="wish-card__seal" aria-hidden="true">✦</span>
+      <h2 class="wish-card__title" id="lbTitle">أمنية لمروة في السنة الجديدة</h2>
+      <p id="lbCap" class="lightbox__cap"></p>
+    </article>
+  </div>
+
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <filter id="velvetEdge" x="-8%" y="-12%" width="116%" height="124%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.015 0.03" numOctaves="2" seed="9" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+
+  <script src="./app.js?v=44"></script>
+</body>
+</html>
